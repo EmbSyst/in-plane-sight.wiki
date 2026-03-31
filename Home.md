@@ -10,7 +10,7 @@
 Dieses Dokument beschreibt die Architektur des "SDR Holo Globe"-Projekts. Das System besteht aus zwei Hauptkomponenten: Der Empfangs- und Verarbeitungseinheit (Raspberry Pi + HackRF) und der Visualisierungseinheit (Holo Globe + Microcontroller).
 
 ### Architektur-Diagramm
-*(Hinweis: Dieses Diagramm wird von GitHub automatisch gerendert)*
+
 
 ```mermaid
 flowchart TD
