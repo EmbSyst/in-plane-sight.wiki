@@ -60,3 +60,51 @@ flowchart TD
 * [[Hardware: Schaltplan & Pinout]]
 * [[Architektur: Schnittstellen]]
 * [[SW-Globe: Koordinaten-Mapping]]
+
+🌳 Die Wiki-Baumstruktur
+
+Home (Die Startseite: Kurzer Pitch des Projekts, Teammitglieder, Projektziel)
+
+1. Projektmanagement
+
+Orga: Zeitplan & Meilensteine (Euer 12-Wochen-Plan)
+
+Orga: Meeting-Protokolle (Kurze Notizen eurer wöchentlichen Syncs)
+
+Orga: Nutzer-Feedback (Ergebnisse aus Woche 5)
+
+2. Systemarchitektur
+
+Architektur: Gesamtsystem (Ein High-Level-Blockschaltbild: Wie hängen SDR, RasPi und Globe zusammen?)
+
+Architektur: Schnittstellen (Das Protokoll und Datenformat zwischen RasPi und Holo Globe aus Woche 4)
+
+3. Hardware
+
+Hardware: Bauteilliste (BOM) (RasPi, HackRF One, Magnetsensor, Kondensator, LEDs, etc. mit Links)
+
+Hardware: Schaltplan & Pinout (Wie ist was am RasPi und am Microcontroller angeschlossen?)
+
+Hardware: Mechanischer Aufbau (Stromversorgung, Einbau der LEDs und des Wifi-Moduls in den Globe)
+
+4. Software: SDR & RasPi
+
+SW-RasPi: Setup & Treiber (Wie installiert man das OS und den HackRF Treiber?)
+
+SW-RasPi: dump1090 & API (Konfiguration von dump1090 und der lokalen Webserver/JSON-Schnittstelle)
+
+SW-RasPi: Frontend & Touch-UI (Doku zur Anzeige und Flugzeug-Selektion)
+
+5. Software: Holo Globe
+
+SW-Globe: Microcontroller Setup (Welche IDE, welche Libraries?)
+
+SW-Globe: Koordinaten-Mapping (Die Mathematik/Logik: Wie wird GPS auf die LED-Kugel gemappt?)
+
+SW-Globe: LED-Steuerung & Zoom (Wie funktioniert das Zeichnen der Weltkarte, Flugzeuge und der Zoom?)
+
+6. Testing & Betrieb
+
+Testing: Systemtests (Wie testet man das System vor der Abgabe?)
+
+Manual: Inbetriebnahme (Eine Schritt-für-Schritt-Anleitung, um das Gesamtsystem vom kalten Zustand aus zu starten)
