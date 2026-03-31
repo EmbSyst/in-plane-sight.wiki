@@ -1,8 +1,8 @@
 # Systemarchitektur: Gesamtsystem
 
 **Status:** 🟡 In Bearbeitung (Draft)  
-**Zuletzt aktualisiert:** [31.03.2026] 
-**Verantwortlich:** [Noa Kähling]
+**Zuletzt aktualisiert:** 31.03.2026[Datum einfügen]  
+**Verantwortlich:** Noa Kähling
 
 ---
 
