@@ -28,7 +28,7 @@ Wir sind ein vierköpfiges Team. Hier sind unsere primären Verantwortlichkeiten
 Wo möchtest du starten? Hier sind die wichtigsten Absprünge in unsere Dokumentation:
 
 * **[Projektplan & Meilensteine](Orga:-Zeitplan-&-Meilensteine):** Unser 12-Wochen-Plan.
-* **[Systemarchitektur](Architektur: Gesamtsystem):** Wie RasPi, HackRF und Holo Globe miteinander kommunizieren.
+* **[Systemarchitektur](Architektur:-Gesamtsystem):** Wie RasPi, HackRF und Holo Globe miteinander kommunizieren.
 * **[Hardware & Schaltpläne](Hardware:-Schaltplan-&-Pinout):** Bauteilliste und Pin-Belegungen.
 * **[Koordinaten-Mapping](SW-Globe:-Koordinaten-Mapping):** Die Mathematik hinter der Kugel-Darstellung.
 
