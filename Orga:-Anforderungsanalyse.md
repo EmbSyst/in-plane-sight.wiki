@@ -1,8 +1,7 @@
 # Anforderungsanalyse (Requirements)
 
-**Status:** 🟡 In Bearbeitung (Draft)  
-**Zuletzt aktualisiert:** [Datum einfügen]  
-**Verantwortlich:** [Name einfügen]
+**Status:** 🟡 In Bearbeitung (Draft)
+**Verantwortlich:** Noa Kähling
 
 ---
 
@@ -37,7 +36,7 @@ Dieses Dokument definiert die funktionalen und nicht-funktionalen Anforderungen 
 | :--- | :--- | :--- | :---: |
 | **NFA-01** | **Echtzeitfähigkeit** | Die Latenz zwischen dem Empfang eines ADS-B Signals und der Darstellung auf dem Globus darf maximal [X] Sekunden betragen. | Must |
 | **NFA-02** | **Rotations-Stabilität** | Die LED-Berechnung muss schnell genug sein, um bei einer Drehzahl von [X] U/min ein flimmerfreies Bild zu erzeugen. | Must |
-| **NFA-03** | **Elektrische Sicherheit** | Die Stromversorgung (Netzteil + Kondensatoren) muss Spannungsspitzen beim gleichzeitigen Aufleuchten vieler LEDs abfangen, ohne dass der Microcontroller neustartet. | Must |
+| **NFA-03** | **Elektrische Sicherheit** | Die Stromversorgung (Netzteil + Kondensatoren) muss Spannungsspitzen und Ausfälle aufgrund des Schleifrings beim gleichzeitigen Aufleuchten vieler LEDs abfangen, ohne dass der Microcontroller neustartet. | Must |
 | **NFA-04** | **Usability (Touch)** | Das Touch-Interface muss ohne Vorwissen intuitiv bedienbar sein (Nachweis durch Nutzer-Tests in Woche 5). | Should |
 
 ---
@@ -45,7 +44,7 @@ Dieses Dokument definiert die funktionalen und nicht-funktionalen Anforderungen 
 ## 4. System- und Hardware-Anforderungen
 *Vorgegebene Rahmenbedingungen für die Umsetzung:*
 
-* **Hardware-Basis:** Raspberry Pi [Version] und HackRF One.
+* **Hardware-Basis:** Raspberry Pi 5 und HackRF One.
 * **Microcontroller:** ESP32 / Arduino [Typ eintragen] mit WiFi-Fähigkeit.
 * **Schnittstellen:** Lokales WLAN zur Kommunikation zwischen RasPi und Globus; I2C/SPI für Hardware-Module.
 * **Mechanik:** Der mechanische Aufbau des Globus muss eine dauerhafte, störungsfreie Rotation erlauben (Schleifringe für Stromversorgung).
