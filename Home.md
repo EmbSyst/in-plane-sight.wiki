@@ -8,14 +8,14 @@ Dieses Projekt entsteht im Rahmen der Veranstaltung "Embedded Systems" und hat d
 
 ---
 
-## ✨ Key Features
+## Key Features
 * **Live-Empfang:** Dekodierung von echten ADS-B Flugzeugsignalen (1090 MHz) über einen HackRF One und Raspberry Pi.
 * **Touch-Interface:** Selektion und Filterung einzelner Flugzeuge über ein lokales Web-Frontend auf einem Touchdisplay.
-* **Holo-Visualisierung:** Räumliche Darstellung der Flugzeuge auf einem modifizierten Globus mittels synchronisierten LED-Streifen und Magnetsensor-Interrupts.
+* **Holo-Visualisierung:** Räumliche Darstellung der Flugzeuge auf einem modifizierten Globus mittels synchronisierten LED-Streifen.
 
 ---
 
-## 👥 Das Team
+## Das Team
 Wir sind ein vierköpfiges Team. Hier sind unsere primären Verantwortlichkeiten:
 * **[Name 1]:** [Rolle/Fokus, z.B. SDR & dump1090 Integration]
 * **[Name 2]:** [Rolle/Fokus, z.B. Frontend & API]
@@ -24,13 +24,13 @@ Wir sind ein vierköpfiges Team. Hier sind unsere primären Verantwortlichkeiten
 
 ---
 
-## 🚀 Schnelleinstieg
+## Schnelleinstieg
 Wo möchtest du starten? Hier sind die wichtigsten Absprünge in unsere Dokumentation:
 
-* 🧭 **[Projektplan & Meilensteine](Orga:-Zeitplan-&-Meilensteine):** Unser 12-Wochen-Plan.
-* 🏗️ **[Systemarchitektur](Architektur:-Gesamtsystem):** Wie RasPi, HackRF und Holo Globe miteinander kommunizieren.
-* 🔌 **[Hardware & Schaltpläne](Hardware:-Schaltplan-&-Pinout):** Bauteilliste und Pin-Belegungen.
-* 💻 **[Koordinaten-Mapping](SW-Globe:-Koordinaten-Mapping):** Die Mathematik hinter der Kugel-Darstellung.
+* **[Projektplan & Meilensteine](Orga:-Zeitplan-&-Meilensteine):** Unser 12-Wochen-Plan.
+* **[Systemarchitektur](Architektur:-Gesamtsystem):** Wie RasPi, HackRF und Holo Globe miteinander kommunizieren.
+* **[Hardware & Schaltpläne](Hardware:-Schaltplan-&-Pinout):** Bauteilliste und Pin-Belegungen.
+* **[Koordinaten-Mapping](SW-Globe:-Koordinaten-Mapping):** Die Mathematik hinter der Kugel-Darstellung.
 
 ---
-*Erstellt im Semester [Dein Semester/Jahr] an der [Name deiner Uni/Hochschule].*
+*Erstellt im Sommersemester 2026 an der Hochschule Heilbronn.*
