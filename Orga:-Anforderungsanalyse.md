@@ -1,6 +1,7 @@
 # Anforderungsanalyse (Requirements)
 
 **Status:** 🟡 In Bearbeitung (Draft)
+
 **Verantwortlich:** Noa Kähling
 
 ---
