@@ -4,7 +4,6 @@
 
 **1. Projektmanagement**
 * [[Zeitplan & Meilensteine|Orga: Zeitplan & Meilensteine]]
-* [[Meeting-Protokolle|Orga: Meeting-Protokolle]]
 * [[Nutzer-Feedback|Orga: Nutzer-Feedback]]
 
 **2. Systemarchitektur**
@@ -12,7 +11,7 @@
 * [[Schnittstellen|Architektur: Schnittstellen]]
 
 **3. Hardware**
-* [[Bauteilliste (BOM)|Hardware: Bauteilliste (BOM)]]
+* [[Bauteilliste|Hardware: Bauteilliste]]
 * [[Schaltplan & Pinout|Hardware: Schaltplan & Pinout]]
 * [[Mechanischer Aufbau|Hardware: Mechanischer Aufbau]]
 
