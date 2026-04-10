@@ -17,7 +17,7 @@
 * [[Mechanischer Aufbau|Hardware: Mechanischer Aufbau]]
 
 **4. Software: SDR & RasPi**
-* [[Setup & Treiber|SW-RasPi: Setup & Treiber]]
+* [[Designentscheidungen|SW-RasPi: Designentscheidungen]]
 * [[dump1090 & API|SW-RasPi: dump1090 & API]]
 * [[Frontend & Touch-UI|SW-RasPi: Frontend & Touch-UI]]
 
