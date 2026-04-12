@@ -18,7 +18,7 @@
 
 **4. Software: SDR & RasPi**
 * [[Designentscheidungen|SW-RasPi: Designentscheidungen]]
-* [[dump1090 & API|SW-RasPi: dump1090 & API]]
+* [[dump1090 & API|SW-RasPi: Architektur]]
 * [[Frontend & Touch-UI|SW-RasPi: Frontend & Touch-UI]]
 
 **5. Software: Holo Globe**
