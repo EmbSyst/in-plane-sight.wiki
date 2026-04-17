@@ -52,12 +52,3 @@ Wir haben uns für **Option B (Polling der JSON-API)** entschieden. Unser Backen
 Die JSON-Schnittstelle ist der De-facto-Standard für Anwendungen, die auf `dump1090` aufbauen. Sie erspart uns die fehleranfällige und zeitaufwändige Implementierung einer eigenen Flugzeug-Verwaltungslogik. Der kleine Overhead des HTTP-Pollings (z.B. alle 1-2 Sekunden) ist für unsere Echtzeitanforderungen (Visualisierung auf dem Globus) absolut tolerierbar.
 
 ---
-
-## ADR 03: Datenübertragung zum Holo Globe (Microcontroller)
-
-*Hinweis: Dieses ADR dient als Platzhalter und muss noch detailliert ausformuliert werden, sobald die Recherche abgeschlossen ist.*
-
-* **Kontext:** Wie kommen die Koordinaten vom RasPi zum rotierenden Globus?
-* **Alternativen:** Kabelgebunden (Schleifring), Bluetooth, lokales WLAN (UDP vs. TCP/HTTP).
-* **Entscheidung:** [Wird in Woche 4 entschieden]
-* **Begründung:** [...]
