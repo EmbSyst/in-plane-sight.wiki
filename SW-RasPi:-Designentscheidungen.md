@@ -1,7 +1,5 @@
 # Designentscheidungen & Rationale (ADR)
 
-**Status:** 🟡 In Bearbeitung  
-**Zuletzt aktualisiert:** 10.04.2026
 
 Dieses Dokument hält die wichtigsten technischen Entscheidungen unseres Projekts fest. Es dient dazu, unseren Entscheidungsprozess, verworfene Alternativen und die finale Begründung für das "SDR Holo Globe"-System transparent zu dokumentieren.
 
